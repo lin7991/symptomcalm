@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "A TCM-Inspired Evening Wind-Down Routine",
-      "path": "/treatments/evening-wind-down-tcm/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 6,
-      "keywords": [
-        "evening routine TCM",
-        "wind down routine",
-        "sleep habits"
-      ],
-      "id": "1343"
-    },
-    {
       "title": "Gua Sha for Jaw Tension: A Careful Home Guide",
       "path": "/treatments/guasha-jaw-tension/",
       "type": "treatment",
@@ -17242,6 +17229,20 @@
       ],
       "id": "1342",
       "published_at": "2026-11-29T13:22:31Z"
+    },
+    {
+      "title": "A TCM-Inspired Evening Wind-Down Routine",
+      "path": "/treatments/evening-wind-down-tcm/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "evening routine TCM",
+        "wind down routine",
+        "sleep habits"
+      ],
+      "id": "1343",
+      "published_at": "2026-11-29T19:50:11Z"
     }
   ]
 }
