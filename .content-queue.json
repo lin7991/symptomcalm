@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "The TCM Organ Clock: What the 24-Hour Cycle Means",
-      "path": "/tcm-basics/organ-clock-24-hour-cycle/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "TCM organ clock",
-        "Chinese body clock",
-        "circadian rhythm TCM"
-      ],
-      "id": "1340"
-    },
-    {
       "title": "How TCM Views Stress: From Alarm Signal to Recovery",
       "path": "/tcm-basics/stress-tcm-theory/",
       "type": "tcm-basics",
@@ -17239,6 +17226,20 @@
       ],
       "id": "1339",
       "published_at": "2026-11-28T17:33:34Z"
+    },
+    {
+      "title": "The TCM Organ Clock: What the 24-Hour Cycle Means",
+      "path": "/tcm-basics/organ-clock-24-hour-cycle/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "TCM organ clock",
+        "Chinese body clock",
+        "circadian rhythm TCM"
+      ],
+      "id": "1340",
+      "published_at": "2026-11-29T00:16:22Z"
     }
   ]
 }
