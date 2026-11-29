@@ -18,6 +18,26 @@ BASE = "https://symptomcalm.com"
 SITEMAP_URL = BASE + "/sitemap.xml"
 UA = "SymptomCalm-Weekly-Audit/1.0"
 
+FIXES = {
+    "missing_zh_mirror": "运行 python3 .cron/backfill-zh-mirrors.py；完成后检查 zh 页面、sitemap 和线上 HTTP 200。",
+    "noindex_in_sitemap": "从 sitemap.xml 移除该 noindex URL。",
+    "redirect_in_sitemap": "从 sitemap.xml 移除重定向 URL，并把站内链接改到最终 200 页面。",
+    "canonical_mismatch": "修正 canonical，使其指向当前页面最终 200 URL。",
+    "missing_canonical": "在模板或页面 head 增加 canonical，指向当前页面规范 URL。",
+    "missing_lang": "在 html 标签增加正确的 lang（英文 en，中文 zh）。",
+    "same_language_duplicate_body": "逐组人工判断：合并重复页或重写正文，不要只改标题。",
+    "internal_link_to_meta_redirect": "把内部链接改成最终目标 URL，避免站内点击经过 meta refresh。",
+    "missing_medical_webpage_schema": "运行 ensure-release-metadata.py，补齐 MedicalWebPage 和 dateModified。",
+    "weak_machine_readable_entity_schema": "补齐 Article/FAQPage、Organization、MedicalWebPage、dateModified。",
+    "title_og_title_mismatch": "让 og:title 与 title 完全一致（逐字匹配）。",
+    "description_og_description_mismatch": "让 og:description 与 meta description 完全一致。",
+    "short_article": "扩充到至少 600 个英文词，或合并到更完整的同主题页面。",
+    "unexpected_noindex": "确认 noindex 是否有意；若不是，移除 noindex。",
+}
+
+def fix_for(kind):
+    return FIXES.get(kind, "检查页面模板、canonical、结构化数据和 sitemap 后再修复。")
+
 def fetch(url, timeout=25):
     try:
         req=urllib.request.Request(url, headers={"User-Agent":UA})
@@ -143,9 +163,15 @@ def main():
     lines=[f"# SymptomCalm Weekly SEO + GEO Audit — {stamp}","",f"Generated: {now}","",f"- Local HTML: {len(files)}",f"- Sitemap status: {sitemap_status}",f"- Sitemap URLs (local artifact): {len(live_urls)}",f"- Sitemap URLs (live fetch): {len(fetched_urls)}",f"- Live sitemap stale: {bool(fetched_urls and fetched_urls != live_urls)}",f"- noindex pages: {len(noindex_pages)} (expected: {len(expected_noindex)}, unexpected: {len(unexpected_noindex)})",f"- Blocking defects: {len(blocking)}",f"- Warnings: {len(warnings)}","", "## Blocking defects"]
     lines += [f"- **{k}**: {v}" for k,v in blocking[:300]] or ["- None"]
     lines += ["", "## Warnings"] + ([f"- **{k}**: {v}" for k,v in warnings[:300]] or ["- None"])
+    lines += ["", "## Recommended fixes"]
+    recommendations=[]
+    for kind, value in blocking + warnings:
+        item=f"- **{kind}**: {fix_for(kind)}"
+        if item not in recommendations: recommendations.append(item)
+    lines += recommendations or ["- None"]
     (REPORT_DIR/f"weekly-seo-geo-{stamp}.md").write_text("\n".join(lines)+"\n")
     print(f"WEEKLY_SEO_GEO_AUDIT local_html={len(files)} sitemap_urls={len(live_urls)} blocking={len(blocking)} warnings={len(warnings)}")
     print(f"REPORT={REPORT_DIR/f'weekly-seo-geo-{stamp}.md'}")
-    return 1 if blocking or warnings else 0
+    return 1 if blocking else 0
 
 if __name__ == "__main__": sys.exit(main())

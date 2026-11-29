@@ -151,9 +151,11 @@ fi
 # duplicate bodies, sitemap pollution, and malformed metadata before any commit.
 echo "$(date): Running final SEO/GEO release gate..." >> "$HOME/symptomcalm/.cron/publish.log"
 if ! python3 .cron/weekly-seo-geo-audit.py >> "$HOME/symptomcalm/.cron/publish.log" 2>&1; then
-  echo "$(date): SEO/GEO RELEASE GATE FAILED — refusing to commit; rolling back cycle" >> "$HOME/symptomcalm/.cron/publish.log"
+  echo "$(date): SEO/GEO RELEASE GATE FAILED — see .cron/reports/weekly-seo-geo-$(date +%F).md" >> "$HOME/symptomcalm/.cron/publish.log"
   rollback_run
   exit 1
+else
+  echo "$(date): SEO/GEO release gate passed; warnings (if any) are recorded with Recommended fixes" >> "$HOME/symptomcalm/.cron/publish.log"
 fi
 
 # Commit all changes
