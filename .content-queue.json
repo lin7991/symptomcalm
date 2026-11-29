@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Acupressure for Focus: A Gentle Desk-Side Routine",
-      "path": "/treatments/acupressure-focus-routine/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 6,
-      "keywords": [
-        "acupressure for focus",
-        "desk routine",
-        "concentration"
-      ],
-      "id": "1342"
-    },
-    {
       "title": "A TCM-Inspired Evening Wind-Down Routine",
       "path": "/treatments/evening-wind-down-tcm/",
       "type": "treatment",
@@ -17241,6 +17228,20 @@
       ],
       "id": "1341",
       "published_at": "2026-11-29T07:00:00Z"
+    },
+    {
+      "title": "Acupressure for Focus: A Gentle Desk-Side Routine",
+      "path": "/treatments/acupressure-focus-routine/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "acupressure for focus",
+        "desk routine",
+        "concentration"
+      ],
+      "id": "1342",
+      "published_at": "2026-11-29T13:22:31Z"
     }
   ]
 }
