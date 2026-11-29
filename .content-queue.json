@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "How TCM Views Stress: From Alarm Signal to Recovery",
-      "path": "/tcm-basics/stress-tcm-theory/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 8,
-      "keywords": [
-        "stress TCM theory",
-        "Liver Qi",
-        "TCM stress response"
-      ],
-      "id": "1341"
-    },
-    {
       "title": "Acupressure for Focus: A Gentle Desk-Side Routine",
       "path": "/treatments/acupressure-focus-routine/",
       "type": "treatment",
@@ -17240,6 +17227,20 @@
       ],
       "id": "1340",
       "published_at": "2026-11-29T00:16:22Z"
+    },
+    {
+      "title": "How TCM Views Stress: From Alarm Signal to Recovery",
+      "path": "/tcm-basics/stress-tcm-theory/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 8,
+      "keywords": [
+        "stress TCM theory",
+        "Liver Qi",
+        "TCM stress response"
+      ],
+      "id": "1341",
+      "published_at": "2026-11-29T07:00:00Z"
     }
   ]
 }
