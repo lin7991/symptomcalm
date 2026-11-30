@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Gua Sha for Jaw Tension: A Careful Home Guide",
-      "path": "/treatments/guasha-jaw-tension/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "gua sha jaw tension",
-        "TMJ self-care",
-        "facial gua sha"
-      ],
-      "id": "1344"
-    },
-    {
       "title": "Qigong Walking: A Beginner's Mindful Movement Practice",
       "path": "/treatments/qigong-walking-beginners/",
       "type": "treatment",
@@ -17243,6 +17230,20 @@
       ],
       "id": "1343",
       "published_at": "2026-11-29T19:50:11Z"
+    },
+    {
+      "title": "Gua Sha for Jaw Tension: A Careful Home Guide",
+      "path": "/treatments/guasha-jaw-tension/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "gua sha jaw tension",
+        "TMJ self-care",
+        "facial gua sha"
+      ],
+      "id": "1344",
+      "published_at": "2026-11-30T02:03:19Z"
     }
   ]
 }
