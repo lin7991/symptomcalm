@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "PMS Mood Changes Through a TCM Lens",
-      "path": "/symptoms/womens-health/cycle-mood-tcm/",
-      "type": "cluster",
-      "parent": "womens-health",
-      "estimated_read_time": 8,
-      "keywords": [
-        "PMS mood changes TCM",
-        "irritability before period",
-        "cycle mood"
-      ],
-      "id": "1347"
-    },
-    {
       "title": "Eczema Flare Patterns: A TCM Educational Guide",
       "path": "/symptoms/skin-conditions/eczema-patterns-tcm/",
       "type": "cluster",
@@ -17246,6 +17233,20 @@
       ],
       "id": "1346",
       "published_at": "2026-11-30T15:09:45Z"
+    },
+    {
+      "title": "PMS Mood Changes Through a TCM Lens",
+      "path": "/symptoms/womens-health/cycle-mood-tcm/",
+      "type": "cluster",
+      "parent": "womens-health",
+      "estimated_read_time": 8,
+      "keywords": [
+        "PMS mood changes TCM",
+        "irritability before period",
+        "cycle mood"
+      ],
+      "id": "1347",
+      "published_at": "2026-11-30T21:31:49Z"
     }
   ]
 }
