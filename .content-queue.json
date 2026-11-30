@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Qigong Walking: A Beginner's Mindful Movement Practice",
-      "path": "/treatments/qigong-walking-beginners/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 6,
-      "keywords": [
-        "qigong walking",
-        "walking meditation",
-        "beginner qigong"
-      ],
-      "id": "1345"
-    },
-    {
       "title": "Seasonal Allergies and TCM: A Pattern-Based Perspective",
       "path": "/symptoms/allergies/pollen-season-tcm/",
       "type": "cluster",
@@ -17244,6 +17231,20 @@
       ],
       "id": "1344",
       "published_at": "2026-11-30T02:03:19Z"
+    },
+    {
+      "title": "Qigong Walking: A Beginner's Mindful Movement Practice",
+      "path": "/treatments/qigong-walking-beginners/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "qigong walking",
+        "walking meditation",
+        "beginner qigong"
+      ],
+      "id": "1345",
+      "published_at": "2026-11-30T08:47:58Z"
     }
   ]
 }
