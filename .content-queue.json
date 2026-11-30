@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Seasonal Allergies and TCM: A Pattern-Based Perspective",
-      "path": "/symptoms/allergies/pollen-season-tcm/",
-      "type": "cluster",
-      "parent": "allergies",
-      "estimated_read_time": 8,
-      "keywords": [
-        "seasonal allergies TCM",
-        "hay fever perspective",
-        "allergy patterns"
-      ],
-      "id": "1346"
-    },
-    {
       "title": "PMS Mood Changes Through a TCM Lens",
       "path": "/symptoms/womens-health/cycle-mood-tcm/",
       "type": "cluster",
@@ -17245,6 +17232,20 @@
       ],
       "id": "1345",
       "published_at": "2026-11-30T08:47:58Z"
+    },
+    {
+      "title": "Seasonal Allergies and TCM: A Pattern-Based Perspective",
+      "path": "/symptoms/allergies/pollen-season-tcm/",
+      "type": "cluster",
+      "parent": "allergies",
+      "estimated_read_time": 8,
+      "keywords": [
+        "seasonal allergies TCM",
+        "hay fever perspective",
+        "allergy patterns"
+      ],
+      "id": "1346",
+      "published_at": "2026-11-30T15:09:45Z"
     }
   ]
 }
