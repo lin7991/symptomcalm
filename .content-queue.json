@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Sinus Pressure and TCM: Understanding the Dampness Analogy",
-      "path": "/symptoms/sinus/sinus-pressure-dampness-tcm/",
-      "type": "cluster",
-      "parent": "sinus",
-      "estimated_read_time": 8,
-      "keywords": [
-        "sinus pressure TCM",
-        "dampness analogy",
-        "sinus congestion"
-      ],
-      "id": "1349"
-    },
-    {
       "title": "Cold Hands and Feet: A TCM Pattern Map",
       "path": "/symptoms/circulation/cold-hands-feet-tcm/",
       "type": "cluster",
@@ -51,6 +38,136 @@
         "neck mobility"
       ],
       "id": "1352"
+    },
+    {
+      "title": "Racing Thoughts at Night: A TCM-Informed Sleep Map",
+      "path": "/symptoms/insomnia/nighttime-racing-thoughts-tcm/",
+      "type": "cluster",
+      "parent": "insomnia",
+      "estimated_read_time": 7,
+      "keywords": [
+        "racing thoughts at night",
+        "sleep support",
+        "TCM insomnia"
+      ],
+      "id": "1355"
+    },
+    {
+      "title": "Sinus Headaches and TCM: Mapping Pressure, Wind, and Dampness",
+      "path": "/symptoms/sinus-health/sinus-headache-tcm/",
+      "type": "cluster",
+      "parent": "sinus-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "sinus headache",
+        "sinus pressure",
+        "TCM patterns"
+      ],
+      "id": "1356"
+    },
+    {
+      "title": "Period Fatigue: A TCM Guide to Energy Patterns Across the Cycle",
+      "path": "/symptoms/womens-health/period-fatigue-tcm/",
+      "type": "cluster",
+      "parent": "womens-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "period fatigue",
+        "menstrual energy",
+        "TCM womens health"
+      ],
+      "id": "1359"
+    },
+    {
+      "title": "Why You Feel Tired on Weekends: A TCM Rhythm Perspective",
+      "path": "/symptoms/fatigue/weekend-fatigue-tcm/",
+      "type": "cluster",
+      "parent": "fatigue",
+      "estimated_read_time": 6,
+      "keywords": [
+        "weekend fatigue",
+        "rest and energy",
+        "TCM fatigue"
+      ],
+      "id": "1361"
+    },
+    {
+      "title": "Wrist Tension from Typing: A TCM Self-Awareness Guide",
+      "path": "/symptoms/joint-pain/wrist-tension-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 6,
+      "keywords": [
+        "wrist tension",
+        "typing discomfort",
+        "TCM joint pain"
+      ],
+      "id": "1362"
+    },
+    {
+      "title": "Qi and Blood in TCM: The Body's Delivery and Power Systems",
+      "path": "/tcm-basics/qi-blood-explained/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 8,
+      "keywords": [
+        "qi and blood",
+        "TCM basics",
+        "Chinese medicine theory"
+      ],
+      "id": "1363"
+    },
+    {
+      "title": "Meridians and Nerves: Two Maps of the Human Body",
+      "path": "/tcm-basics/meridians-vs-nerves/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "meridians and nerves",
+        "TCM meridians",
+        "Western anatomy"
+      ],
+      "id": "1364"
+    },
+    {
+      "title": "Yin-Yang and Your Daily Rhythm: A Practical TCM Explanation",
+      "path": "/tcm-basics/yin-yang-daily-rhythm/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "yin yang",
+        "daily rhythm",
+        "TCM homeostasis"
+      ],
+      "id": "1365"
+    },
+    {
+      "title": "Acupressure for Better Sleep: A Gentle Evening Routine",
+      "path": "/treatments/acupressure-sleep-routine/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "acupressure for sleep",
+        "evening routine",
+        "TCM acupressure"
+      ],
+      "id": "1366"
+    },
+    {
+      "title": "Tui Na for Neck Tension: A Careful Home Guide",
+      "path": "/treatments/tui-na-neck-home-guide/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "tui na neck",
+        "neck tension",
+        "self massage"
+      ],
+      "id": "1367"
     }
   ],
   "published": [
@@ -17248,6 +17365,20 @@
       ],
       "id": "1348",
       "published_at": "2026-12-01T03:47:35Z"
+    },
+    {
+      "title": "Sinus Pressure and TCM: Understanding the Dampness Analogy",
+      "path": "/symptoms/sinus/sinus-pressure-dampness-tcm/",
+      "type": "cluster",
+      "parent": "sinus",
+      "estimated_read_time": 8,
+      "keywords": [
+        "sinus pressure TCM",
+        "dampness analogy",
+        "sinus congestion"
+      ],
+      "id": "1349",
+      "published_at": "2026-12-01T10:22:00Z"
     }
   ]
 }
