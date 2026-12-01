@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Cold Hands and Feet: A TCM Pattern Map",
-      "path": "/symptoms/circulation/cold-hands-feet-tcm/",
-      "type": "cluster",
-      "parent": "circulation",
-      "estimated_read_time": 8,
-      "keywords": [
-        "cold hands feet TCM",
-        "circulation perspective",
-        "Yang deficiency"
-      ],
-      "id": "1350"
-    },
-    {
       "title": "Afternoon Energy Slump: A TCM Timing Guide",
       "path": "/symptoms/fatigue/afternoon-energy-slump-tcm/",
       "type": "cluster",
@@ -17379,6 +17366,20 @@
       ],
       "id": "1349",
       "published_at": "2026-12-01T10:22:00Z"
+    },
+    {
+      "title": "Cold Hands and Feet: A TCM Pattern Map",
+      "path": "/symptoms/circulation/cold-hands-feet-tcm/",
+      "type": "cluster",
+      "parent": "circulation",
+      "estimated_read_time": 8,
+      "keywords": [
+        "cold hands feet TCM",
+        "circulation perspective",
+        "Yang deficiency"
+      ],
+      "id": "1350",
+      "published_at": "2026-12-01T16:55:41Z"
     }
   ]
 }
