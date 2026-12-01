@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Eczema Flare Patterns: A TCM Educational Guide",
-      "path": "/symptoms/skin-conditions/eczema-patterns-tcm/",
-      "type": "cluster",
-      "parent": "skin-conditions",
-      "estimated_read_time": 8,
-      "keywords": [
-        "eczema TCM patterns",
-        "itchy skin perspective",
-        "skin barrier"
-      ],
-      "id": "1348"
-    },
-    {
       "title": "Sinus Pressure and TCM: Understanding the Dampness Analogy",
       "path": "/symptoms/sinus/sinus-pressure-dampness-tcm/",
       "type": "cluster",
@@ -17247,6 +17234,20 @@
       ],
       "id": "1347",
       "published_at": "2026-11-30T21:31:49Z"
+    },
+    {
+      "title": "Eczema Flare Patterns: A TCM Educational Guide",
+      "path": "/symptoms/skin-conditions/eczema-patterns-tcm/",
+      "type": "cluster",
+      "parent": "skin-conditions",
+      "estimated_read_time": 8,
+      "keywords": [
+        "eczema TCM patterns",
+        "itchy skin perspective",
+        "skin barrier"
+      ],
+      "id": "1348",
+      "published_at": "2026-12-01T03:47:35Z"
     }
   ]
 }
