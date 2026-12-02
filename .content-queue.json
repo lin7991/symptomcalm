@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Neck Tension from Screen Time: A TCM Perspective",
-      "path": "/symptoms/joint-pain/screen-neck-tension-tcm/",
-      "type": "cluster",
-      "parent": "joint-pain",
-      "estimated_read_time": 7,
-      "keywords": [
-        "screen neck tension",
-        "tech neck TCM",
-        "neck mobility"
-      ],
-      "id": "1352"
-    },
-    {
       "title": "Racing Thoughts at Night: A TCM-Informed Sleep Map",
       "path": "/symptoms/insomnia/nighttime-racing-thoughts-tcm/",
       "type": "cluster",
@@ -17381,6 +17368,20 @@
       ],
       "id": "1351",
       "published_at": "2026-12-01T23:49:23Z"
+    },
+    {
+      "title": "Neck Tension from Screen Time: A TCM Perspective",
+      "path": "/symptoms/joint-pain/screen-neck-tension-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "screen neck tension",
+        "tech neck TCM",
+        "neck mobility"
+      ],
+      "id": "1352",
+      "published_at": "2026-12-02T06:47:24Z"
     }
   ]
 }
