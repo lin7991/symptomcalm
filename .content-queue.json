@@ -1,45 +1,6 @@
 {
   "queue": [
     {
-      "title": "Racing Thoughts at Night: A TCM-Informed Sleep Map",
-      "path": "/symptoms/insomnia/nighttime-racing-thoughts-tcm/",
-      "type": "cluster",
-      "parent": "insomnia",
-      "estimated_read_time": 7,
-      "keywords": [
-        "racing thoughts at night",
-        "sleep support",
-        "TCM insomnia"
-      ],
-      "id": "1355"
-    },
-    {
-      "title": "Sinus Headaches and TCM: Mapping Pressure, Wind, and Dampness",
-      "path": "/symptoms/sinus-health/sinus-headache-tcm/",
-      "type": "cluster",
-      "parent": "sinus-health",
-      "estimated_read_time": 7,
-      "keywords": [
-        "sinus headache",
-        "sinus pressure",
-        "TCM patterns"
-      ],
-      "id": "1356"
-    },
-    {
-      "title": "Period Fatigue: A TCM Guide to Energy Patterns Across the Cycle",
-      "path": "/symptoms/womens-health/period-fatigue-tcm/",
-      "type": "cluster",
-      "parent": "womens-health",
-      "estimated_read_time": 7,
-      "keywords": [
-        "period fatigue",
-        "menstrual energy",
-        "TCM womens health"
-      ],
-      "id": "1359"
-    },
-    {
       "title": "Why You Feel Tired on Weekends: A TCM Rhythm Perspective",
       "path": "/symptoms/fatigue/weekend-fatigue-tcm/",
       "type": "cluster",
@@ -17382,6 +17343,48 @@
       ],
       "id": "1352",
       "published_at": "2026-12-02T06:47:24Z"
+    },
+    {
+      "title": "Racing Thoughts at Night: A TCM-Informed Sleep Map",
+      "path": "/symptoms/insomnia/nighttime-racing-thoughts-tcm/",
+      "type": "cluster",
+      "parent": "insomnia",
+      "estimated_read_time": 7,
+      "keywords": [
+        "racing thoughts at night",
+        "sleep support",
+        "TCM insomnia"
+      ],
+      "id": "1355",
+      "published_at": "2026-12-03T07:18:33Z"
+    },
+    {
+      "title": "Sinus Headaches and TCM: Mapping Pressure, Wind, and Dampness",
+      "path": "/symptoms/sinus-health/sinus-headache-tcm/",
+      "type": "cluster",
+      "parent": "sinus-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "sinus headache",
+        "sinus pressure",
+        "TCM patterns"
+      ],
+      "id": "1356",
+      "published_at": "2026-12-03T13:48:07Z"
+    },
+    {
+      "title": "Period Fatigue: A TCM Guide to Energy Patterns Across the Cycle",
+      "path": "/symptoms/womens-health/period-fatigue-tcm/",
+      "type": "cluster",
+      "parent": "womens-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "period fatigue",
+        "menstrual energy",
+        "TCM womens health"
+      ],
+      "id": "1359",
+      "published_at": "2026-12-03T20:09:47Z"
     }
   ]
 }
