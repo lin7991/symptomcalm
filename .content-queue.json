@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Wrist Tension from Typing: A TCM Self-Awareness Guide",
-      "path": "/symptoms/joint-pain/wrist-tension-tcm/",
-      "type": "cluster",
-      "parent": "joint-pain",
-      "estimated_read_time": 6,
-      "keywords": [
-        "wrist tension",
-        "typing discomfort",
-        "TCM joint pain"
-      ],
-      "id": "1362"
-    },
-    {
       "title": "Qi and Blood in TCM: The Body's Delivery and Power Systems",
       "path": "/tcm-basics/qi-blood-explained/",
       "type": "tcm-basics",
@@ -17386,6 +17373,20 @@
       ],
       "id": "1361",
       "published_at": "2026-12-04T02:36:45Z"
+    },
+    {
+      "title": "Wrist Tension from Typing: A TCM Self-Awareness Guide",
+      "path": "/symptoms/joint-pain/wrist-tension-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 6,
+      "keywords": [
+        "wrist tension",
+        "typing discomfort",
+        "TCM joint pain"
+      ],
+      "id": "1362",
+      "published_at": "2026-12-04T08:54:12Z"
     }
   ]
 }
