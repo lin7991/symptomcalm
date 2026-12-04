@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Meridians and Nerves: Two Maps of the Human Body",
-      "path": "/tcm-basics/meridians-vs-nerves/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "meridians and nerves",
-        "TCM meridians",
-        "Western anatomy"
-      ],
-      "id": "1364"
-    },
-    {
       "title": "Yin-Yang and Your Daily Rhythm: A Practical TCM Explanation",
       "path": "/tcm-basics/yin-yang-daily-rhythm/",
       "type": "tcm-basics",
@@ -51,6 +38,186 @@
         "self massage"
       ],
       "id": "1367"
+    },
+    {
+      "title": "The Heart-Mind Connection in TCM: Shen Explained",
+      "path": "/tcm-basics/heart-shen-connection/",
+      "type": "basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Heart Shen TCM",
+        "mind body TCM"
+      ],
+      "id": "1368"
+    },
+    {
+      "title": "Liver Qi and Emotional Flexibility: A TCM Perspective",
+      "path": "/tcm-basics/liver-qi-emotional-flexibility/",
+      "type": "basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Liver Qi TCM",
+        "emotional flexibility"
+      ],
+      "id": "1369"
+    },
+    {
+      "title": "What Is Dampness in TCM? A Practical Western Explanation",
+      "path": "/tcm-basics/dampness-tcm-explained/",
+      "type": "basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 8,
+      "keywords": [
+        "Dampness TCM",
+        "TCM body heaviness"
+      ],
+      "id": "1370"
+    },
+    {
+      "title": "Acupressure for Desk Breaks: A Five-Minute TCM Routine",
+      "path": "/treatments/acupressure-desk-break/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "desk acupressure",
+        "acupressure routine"
+      ],
+      "id": "1371"
+    },
+    {
+      "title": "Gua Sha for Forearm Tightness: A Gentle Home Guide",
+      "path": "/treatments/guasha-forearm-tightness/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "forearm gua sha",
+        "gua sha home guide"
+      ],
+      "id": "1372"
+    },
+    {
+      "title": "Moxibustion and Cold Sensitivity: A Safety-First TCM Guide",
+      "path": "/treatments/moxibustion-cold-sensitivity/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "moxibustion cold sensitivity",
+        "moxibustion safety"
+      ],
+      "id": "1373"
+    },
+    {
+      "title": "Tui Na for Shoulder Mobility: A Careful Home Perspective",
+      "path": "/treatments/tui-na-shoulder-mobility/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Tui Na shoulder",
+        "shoulder mobility massage"
+      ],
+      "id": "1374"
+    },
+    {
+      "title": "Qigong Breathing for Beginners: Finding a Comfortable Pace",
+      "path": "/treatments/qigong-breathing-beginners/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "qigong breathing",
+        "beginner qigong"
+      ],
+      "id": "1375"
+    },
+    {
+      "title": "Jaw Clenching at Night: A TCM Pattern Map",
+      "path": "/symptoms/joint-pain/night-jaw-clenching-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "jaw clenching TCM",
+        "night jaw tension"
+      ],
+      "id": "1376"
+    },
+    {
+      "title": "Morning Anxiety: A TCM-Informed Daily Rhythm Guide",
+      "path": "/symptoms/anxiety/morning-anxiety-rhythm-tcm/",
+      "type": "cluster",
+      "parent": "anxiety",
+      "estimated_read_time": 7,
+      "keywords": [
+        "morning anxiety TCM",
+        "anxiety rhythm"
+      ],
+      "id": "1377"
+    },
+    {
+      "title": "Seasonal Sinus Congestion: A TCM Perspective",
+      "path": "/symptoms/sinus/seasonal-sinus-congestion-tcm/",
+      "type": "cluster",
+      "parent": "sinus",
+      "estimated_read_time": 7,
+      "keywords": [
+        "seasonal sinus congestion",
+        "sinus TCM"
+      ],
+      "id": "1378"
+    },
+    {
+      "title": "Stress-Related Digestive Changes: A TCM Map",
+      "path": "/symptoms/digestion/stress-digestion-patterns-tcm/",
+      "type": "cluster",
+      "parent": "digestion",
+      "estimated_read_time": 7,
+      "keywords": [
+        "stress digestion TCM",
+        "gut stress"
+      ],
+      "id": "1379"
+    },
+    {
+      "title": "Cold Feet at Bedtime: Understanding the TCM Pattern Language",
+      "path": "/symptoms/circulation/cold-feet-bedtime-tcm/",
+      "type": "cluster",
+      "parent": "circulation",
+      "estimated_read_time": 7,
+      "keywords": [
+        "cold feet at night",
+        "TCM circulation"
+      ],
+      "id": "1380"
+    },
+    {
+      "title": "Standing All Day and Lower Back Fatigue: A TCM Perspective",
+      "path": "/symptoms/back-pain/standing-back-fatigue-tcm/",
+      "type": "cluster",
+      "parent": "back-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "standing all day back pain",
+        "back fatigue TCM"
+      ],
+      "id": "1381"
+    },
+    {
+      "title": "Cycle-Related Headaches: A TCM Timing Guide",
+      "path": "/symptoms/womens-health/cycle-related-headaches-tcm/",
+      "type": "cluster",
+      "parent": "womens-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "cycle headaches TCM",
+        "period headache patterns"
+      ],
+      "id": "1382"
     }
   ],
   "published": [
@@ -17388,6 +17555,20 @@
       ],
       "id": "1363",
       "published_at": "2026-12-04T15:52:32Z"
+    },
+    {
+      "title": "Meridians and Nerves: Two Maps of the Human Body",
+      "path": "/tcm-basics/meridians-vs-nerves/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "meridians and nerves",
+        "TCM meridians",
+        "Western anatomy"
+      ],
+      "id": "1364",
+      "published_at": "2026-12-04T23:04:58Z"
     }
   ]
 }
