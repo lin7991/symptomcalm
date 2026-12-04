@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Qi and Blood in TCM: The Body's Delivery and Power Systems",
-      "path": "/tcm-basics/qi-blood-explained/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 8,
-      "keywords": [
-        "qi and blood",
-        "TCM basics",
-        "Chinese medicine theory"
-      ],
-      "id": "1363"
-    },
-    {
       "title": "Meridians and Nerves: Two Maps of the Human Body",
       "path": "/tcm-basics/meridians-vs-nerves/",
       "type": "tcm-basics",
@@ -17387,6 +17374,20 @@
       ],
       "id": "1362",
       "published_at": "2026-12-04T08:54:12Z"
+    },
+    {
+      "title": "Qi and Blood in TCM: The Body's Delivery and Power Systems",
+      "path": "/tcm-basics/qi-blood-explained/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 8,
+      "keywords": [
+        "qi and blood",
+        "TCM basics",
+        "Chinese medicine theory"
+      ],
+      "id": "1363",
+      "published_at": "2026-12-04T15:52:32Z"
     }
   ]
 }
