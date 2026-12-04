@@ -1,19 +1,6 @@
 {
   "queue": [
     {
-      "title": "Why You Feel Tired on Weekends: A TCM Rhythm Perspective",
-      "path": "/symptoms/fatigue/weekend-fatigue-tcm/",
-      "type": "cluster",
-      "parent": "fatigue",
-      "estimated_read_time": 6,
-      "keywords": [
-        "weekend fatigue",
-        "rest and energy",
-        "TCM fatigue"
-      ],
-      "id": "1361"
-    },
-    {
       "title": "Wrist Tension from Typing: A TCM Self-Awareness Guide",
       "path": "/symptoms/joint-pain/wrist-tension-tcm/",
       "type": "cluster",
@@ -17385,6 +17372,20 @@
       ],
       "id": "1359",
       "published_at": "2026-12-03T20:09:47Z"
+    },
+    {
+      "title": "Why You Feel Tired on Weekends: A TCM Rhythm Perspective",
+      "path": "/symptoms/fatigue/weekend-fatigue-tcm/",
+      "type": "cluster",
+      "parent": "fatigue",
+      "estimated_read_time": 6,
+      "keywords": [
+        "weekend fatigue",
+        "rest and energy",
+        "TCM fatigue"
+      ],
+      "id": "1361",
+      "published_at": "2026-12-04T02:36:45Z"
     }
   ]
 }
