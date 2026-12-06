@@ -1,43 +1,6 @@
 {
   "queue": [
     {
-      "title": "Tui Na for Neck Tension: A Careful Home Guide",
-      "path": "/treatments/tui-na-neck-home-guide/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "tui na neck",
-        "neck tension",
-        "self massage"
-      ],
-      "id": "1367"
-    },
-    {
-      "title": "The Heart-Mind Connection in TCM: Shen Explained",
-      "path": "/tcm-basics/heart-shen-connection/",
-      "type": "basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "Heart Shen TCM",
-        "mind body TCM"
-      ],
-      "id": "1368"
-    },
-    {
-      "title": "Liver Qi and Emotional Flexibility: A TCM Perspective",
-      "path": "/tcm-basics/liver-qi-emotional-flexibility/",
-      "type": "basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "Liver Qi TCM",
-        "emotional flexibility"
-      ],
-      "id": "1369"
-    },
-    {
       "title": "What Is Dampness in TCM? A Practical Western Explanation",
       "path": "/tcm-basics/dampness-tcm-explained/",
       "type": "basics",
@@ -17571,6 +17534,46 @@
       ],
       "id": "1366",
       "published_at": "2026-12-05T12:11:37Z"
+    },
+    {
+      "title": "Tui Na for Neck Tension: A Careful Home Guide",
+      "path": "/treatments/tui-na-neck-home-guide/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "tui na neck",
+        "neck tension",
+        "self massage"
+      ],
+      "id": "1367",
+      "published_at": "2026-12-05T18:34:12Z"
+    },
+    {
+      "title": "The Heart-Mind Connection in TCM: Shen Explained",
+      "path": "/tcm-basics/heart-shen-connection/",
+      "type": "basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Heart Shen TCM",
+        "mind body TCM"
+      ],
+      "id": "1368",
+      "published_at": "2026-12-06T00:54:46Z"
+    },
+    {
+      "title": "Liver Qi and Emotional Flexibility: A TCM Perspective",
+      "path": "/tcm-basics/liver-qi-emotional-flexibility/",
+      "type": "basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Liver Qi TCM",
+        "emotional flexibility"
+      ],
+      "id": "1369",
+      "published_at": "2026-12-06T13:37:04Z"
     }
   ]
 }
