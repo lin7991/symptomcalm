@@ -1,18 +1,6 @@
 {
   "queue": [
     {
-      "title": "Acupressure for Desk Breaks: A Five-Minute TCM Routine",
-      "path": "/treatments/acupressure-desk-break/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 6,
-      "keywords": [
-        "desk acupressure",
-        "acupressure routine"
-      ],
-      "id": "1371"
-    },
-    {
       "title": "Gua Sha for Forearm Tightness: A Gentle Home Guide",
       "path": "/treatments/guasha-forearm-tightness/",
       "type": "treatment",
@@ -17575,6 +17563,19 @@
       ],
       "id": "1370",
       "published_at": "2026-12-06T20:43:20Z"
+    },
+    {
+      "title": "Acupressure for Desk Breaks: A Five-Minute TCM Routine",
+      "path": "/treatments/acupressure-desk-break/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "desk acupressure",
+        "acupressure routine"
+      ],
+      "id": "1371",
+      "published_at": "2026-12-07T15:23:26Z"
     }
   ]
 }
