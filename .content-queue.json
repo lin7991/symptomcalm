@@ -1,30 +1,6 @@
 {
   "queue": [
     {
-      "title": "Gua Sha for Forearm Tightness: A Gentle Home Guide",
-      "path": "/treatments/guasha-forearm-tightness/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "forearm gua sha",
-        "gua sha home guide"
-      ],
-      "id": "1372"
-    },
-    {
-      "title": "Moxibustion and Cold Sensitivity: A Safety-First TCM Guide",
-      "path": "/treatments/moxibustion-cold-sensitivity/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "moxibustion cold sensitivity",
-        "moxibustion safety"
-      ],
-      "id": "1373"
-    },
-    {
       "title": "Tui Na for Shoulder Mobility: A Careful Home Perspective",
       "path": "/treatments/tui-na-shoulder-mobility/",
       "type": "treatment",
@@ -17576,6 +17552,32 @@
       ],
       "id": "1371",
       "published_at": "2026-12-07T15:23:26Z"
+    },
+    {
+      "title": "Gua Sha for Forearm Tightness: A Gentle Home Guide",
+      "path": "/treatments/guasha-forearm-tightness/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "forearm gua sha",
+        "gua sha home guide"
+      ],
+      "id": "1372",
+      "published_at": "2026-12-07T21:50:28Z"
+    },
+    {
+      "title": "Moxibustion and Cold Sensitivity: A Safety-First TCM Guide",
+      "path": "/treatments/moxibustion-cold-sensitivity/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "moxibustion cold sensitivity",
+        "moxibustion safety"
+      ],
+      "id": "1373",
+      "published_at": "2026-12-08T04:14:23Z"
     }
   ]
 }
