@@ -1,42 +1,6 @@
 {
   "queue": [
     {
-      "title": "Tui Na for Shoulder Mobility: A Careful Home Perspective",
-      "path": "/treatments/tui-na-shoulder-mobility/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "Tui Na shoulder",
-        "shoulder mobility massage"
-      ],
-      "id": "1374"
-    },
-    {
-      "title": "Qigong Breathing for Beginners: Finding a Comfortable Pace",
-      "path": "/treatments/qigong-breathing-beginners/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "qigong breathing",
-        "beginner qigong"
-      ],
-      "id": "1375"
-    },
-    {
-      "title": "Jaw Clenching at Night: A TCM Pattern Map",
-      "path": "/symptoms/joint-pain/night-jaw-clenching-tcm/",
-      "type": "cluster",
-      "parent": "joint-pain",
-      "estimated_read_time": 7,
-      "keywords": [
-        "jaw clenching TCM",
-        "night jaw tension"
-      ],
-      "id": "1376"
-    },
-    {
       "title": "Morning Anxiety: A TCM-Informed Daily Rhythm Guide",
       "path": "/symptoms/anxiety/morning-anxiety-rhythm-tcm/",
       "type": "cluster",
@@ -17578,6 +17542,45 @@
       ],
       "id": "1373",
       "published_at": "2026-12-08T04:14:23Z"
+    },
+    {
+      "title": "Tui Na for Shoulder Mobility: A Careful Home Perspective",
+      "path": "/treatments/tui-na-shoulder-mobility/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Tui Na shoulder",
+        "shoulder mobility massage"
+      ],
+      "id": "1374",
+      "published_at": "2026-12-08T10:47:35Z"
+    },
+    {
+      "title": "Qigong Breathing for Beginners: Finding a Comfortable Pace",
+      "path": "/treatments/qigong-breathing-beginners/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "qigong breathing",
+        "beginner qigong"
+      ],
+      "id": "1375",
+      "published_at": "2026-12-08T17:03:58Z"
+    },
+    {
+      "title": "Jaw Clenching at Night: A TCM Pattern Map",
+      "path": "/symptoms/joint-pain/night-jaw-clenching-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "jaw clenching TCM",
+        "night jaw tension"
+      ],
+      "id": "1376",
+      "published_at": "2026-12-08T23:30:13Z"
     }
   ]
 }
