@@ -13,18 +13,6 @@
       "id": "1377"
     },
     {
-      "title": "Seasonal Sinus Congestion: A TCM Perspective",
-      "path": "/symptoms/sinus/seasonal-sinus-congestion-tcm/",
-      "type": "cluster",
-      "parent": "sinus",
-      "estimated_read_time": 7,
-      "keywords": [
-        "seasonal sinus congestion",
-        "sinus TCM"
-      ],
-      "id": "1378"
-    },
-    {
       "title": "Stress-Related Digestive Changes: A TCM Map",
       "path": "/symptoms/digestion/stress-digestion-patterns-tcm/",
       "type": "cluster",
@@ -17581,6 +17569,19 @@
       ],
       "id": "1376",
       "published_at": "2026-12-08T23:30:13Z"
+    },
+    {
+      "title": "Seasonal Sinus Congestion: A TCM Perspective",
+      "path": "/symptoms/sinus/seasonal-sinus-congestion-tcm/",
+      "type": "cluster",
+      "parent": "sinus",
+      "estimated_read_time": 7,
+      "keywords": [
+        "seasonal sinus congestion",
+        "sinus TCM"
+      ],
+      "id": "1378",
+      "published_at": "2026-12-09T14:41:48Z"
     }
   ]
 }
