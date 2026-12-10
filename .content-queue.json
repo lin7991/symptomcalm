@@ -1,18 +1,6 @@
 {
   "queue": [
     {
-      "title": "Standing All Day and Lower Back Fatigue: A TCM Perspective",
-      "path": "/symptoms/back-pain/standing-back-fatigue-tcm/",
-      "type": "cluster",
-      "parent": "back-pain",
-      "estimated_read_time": 7,
-      "keywords": [
-        "standing all day back pain",
-        "back fatigue TCM"
-      ],
-      "id": "1381"
-    },
-    {
       "title": "Cycle-Related Headaches: A TCM Timing Guide",
       "path": "/symptoms/womens-health/cycle-related-headaches-tcm/",
       "type": "cluster",
@@ -17765,6 +17753,19 @@
       ],
       "id": "1380",
       "published_at": "2026-12-10T04:28:11Z"
+    },
+    {
+      "title": "Standing All Day and Lower Back Fatigue: A TCM Perspective",
+      "path": "/symptoms/back-pain/standing-back-fatigue-tcm/",
+      "type": "cluster",
+      "parent": "back-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "standing all day back pain",
+        "back fatigue TCM"
+      ],
+      "id": "1381",
+      "published_at": "2026-12-10T12:15:15Z"
     }
   ]
 }
