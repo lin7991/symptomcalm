@@ -22,6 +22,7 @@ CONTENT_DIRS = [
     "symptoms/respiratory-health", "symptoms/stress",
     "symptoms/eye-health",
     "symptoms/ear-health-tinnitus", "symptoms/sinus-health", "symptoms/sinus",
+    "symptoms/circulation",
     "tcm-basics",
     "treatments",
 ]

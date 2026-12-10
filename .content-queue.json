@@ -1,42 +1,6 @@
 {
   "queue": [
     {
-      "title": "Morning Anxiety: A TCM-Informed Daily Rhythm Guide",
-      "path": "/symptoms/anxiety/morning-anxiety-rhythm-tcm/",
-      "type": "cluster",
-      "parent": "anxiety",
-      "estimated_read_time": 7,
-      "keywords": [
-        "morning anxiety TCM",
-        "anxiety rhythm"
-      ],
-      "id": "1377"
-    },
-    {
-      "title": "Stress-Related Digestive Changes: A TCM Map",
-      "path": "/symptoms/digestion/stress-digestion-patterns-tcm/",
-      "type": "cluster",
-      "parent": "digestion",
-      "estimated_read_time": 7,
-      "keywords": [
-        "stress digestion TCM",
-        "gut stress"
-      ],
-      "id": "1379"
-    },
-    {
-      "title": "Cold Feet at Bedtime: Understanding the TCM Pattern Language",
-      "path": "/symptoms/circulation/cold-feet-bedtime-tcm/",
-      "type": "cluster",
-      "parent": "circulation",
-      "estimated_read_time": 7,
-      "keywords": [
-        "cold feet at night",
-        "TCM circulation"
-      ],
-      "id": "1380"
-    },
-    {
       "title": "Standing All Day and Lower Back Fatigue: A TCM Perspective",
       "path": "/symptoms/back-pain/standing-back-fatigue-tcm/",
       "type": "cluster",
@@ -59,6 +23,186 @@
         "period headache patterns"
       ],
       "id": "1382"
+    },
+    {
+      "title": "Stress Eating Through a TCM Lens",
+      "path": "/symptoms/digestion/stress-eating-tcm/",
+      "type": "cluster",
+      "parent": "digestion",
+      "estimated_read_time": 7,
+      "keywords": [
+        "stress eating TCM",
+        "emotional eating"
+      ],
+      "id": "1383"
+    },
+    {
+      "title": "Nighttime Itching: A TCM Pattern Map",
+      "path": "/symptoms/skin-conditions/night-itching-tcm/",
+      "type": "cluster",
+      "parent": "skin-conditions",
+      "estimated_read_time": 7,
+      "keywords": [
+        "night itching TCM",
+        "itchy skin at night"
+      ],
+      "id": "1384"
+    },
+    {
+      "title": "Dry Winter Skin and TCM Theory",
+      "path": "/symptoms/skin-conditions/dry-skin-winter-tcm/",
+      "type": "cluster",
+      "parent": "skin-conditions",
+      "estimated_read_time": 6,
+      "keywords": [
+        "dry winter skin TCM",
+        "skin dryness"
+      ],
+      "id": "1385"
+    },
+    {
+      "title": "Wrist Pain from Keyboard Work: A TCM Perspective",
+      "path": "/symptoms/joint-pain/wrist-pain-keyboard-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "keyboard wrist pain TCM",
+        "wrist tension"
+      ],
+      "id": "1386"
+    },
+    {
+      "title": "Hip Flexor Tension and the TCM Body Map",
+      "path": "/symptoms/joint-pain/hip-flexor-tension-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "hip flexor tension TCM",
+        "hip tightness"
+      ],
+      "id": "1387"
+    },
+    {
+      "title": "Social Anxiety Through a TCM Lens",
+      "path": "/symptoms/mental-emotional-health/social-anxiety-tcm/",
+      "type": "cluster",
+      "parent": "mental-emotional-health",
+      "estimated_read_time": 8,
+      "keywords": [
+        "social anxiety TCM",
+        "social nervousness"
+      ],
+      "id": "1388"
+    },
+    {
+      "title": "Irritability and TCM: Reading the Body's Signals",
+      "path": "/symptoms/mental-emotional-health/irritability-tcm/",
+      "type": "cluster",
+      "parent": "mental-emotional-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "irritability TCM",
+        "anger and stress"
+      ],
+      "id": "1389"
+    },
+    {
+      "title": "Exercise Recovery Through a TCM Lens",
+      "path": "/symptoms/fatigue/recovery-after-exercise-tcm/",
+      "type": "cluster",
+      "parent": "fatigue",
+      "estimated_read_time": 7,
+      "keywords": [
+        "exercise recovery TCM",
+        "post workout fatigue"
+      ],
+      "id": "1390"
+    },
+    {
+      "title": "Qi and Blood in TCM: The Body's Delivery Network",
+      "path": "/tcm-basics/qi-blood-tcm/",
+      "type": "basics",
+      "parent": "",
+      "estimated_read_time": 8,
+      "keywords": [
+        "Qi and Blood TCM",
+        "qi blood relationship"
+      ],
+      "id": "1391"
+    },
+    {
+      "title": "Qigong Breathing Basics for Beginners",
+      "path": "/treatments/qigong-breathing-basics-tcm/",
+      "type": "treatment",
+      "parent": "",
+      "estimated_read_time": 7,
+      "keywords": [
+        "qigong breathing",
+        "breathing exercises TCM"
+      ],
+      "id": "1392"
+    },
+    {
+      "title": "Tui Na Self-Massage Basics: A Gentle Introduction",
+      "path": "/treatments/tui-na-self-massage-basics-tcm/",
+      "type": "treatment",
+      "parent": "",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Tui Na self massage",
+        "self massage TCM"
+      ],
+      "id": "1393"
+    },
+    {
+      "title": "Moxibustion Safety: What Beginners Should Know",
+      "path": "/treatments/moxibustion-safety-guide-tcm/",
+      "type": "treatment",
+      "parent": "",
+      "estimated_read_time": 7,
+      "keywords": [
+        "moxibustion safety",
+        "moxa beginners"
+      ],
+      "id": "1394"
+    },
+    {
+      "title": "PMS Food Cravings Through a TCM Lens",
+      "path": "/symptoms/womens-health/pms-food-cravings-tcm/",
+      "type": "cluster",
+      "parent": "womens-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "PMS food cravings TCM",
+        "menstrual cravings"
+      ],
+      "id": "1395"
+    },
+    {
+      "title": "Stress-Linked Chest Tightness: A TCM Perspective",
+      "path": "/symptoms/respiratory-health/chest-tightness-stress-tcm/",
+      "type": "cluster",
+      "parent": "respiratory-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "stress chest tightness TCM",
+        "chest tension"
+      ],
+      "id": "1396"
+    },
+    {
+      "title": "Weather-Pressure Headaches and TCM Patterns",
+      "path": "/symptoms/headaches/weather-pressure-headaches-tcm/",
+      "type": "cluster",
+      "parent": "headaches",
+      "estimated_read_time": 7,
+      "keywords": [
+        "weather pressure headaches TCM",
+        "barometric pressure headache"
+      ],
+      "id": "1397"
     }
   ],
   "published": [
@@ -17571,6 +17715,19 @@
       "published_at": "2026-12-08T23:30:13Z"
     },
     {
+      "title": "Morning Anxiety: A TCM-Informed Daily Rhythm Guide",
+      "path": "/symptoms/anxiety/morning-anxiety-rhythm-tcm/",
+      "type": "cluster",
+      "parent": "anxiety",
+      "estimated_read_time": 7,
+      "keywords": [
+        "morning anxiety TCM",
+        "anxiety rhythm"
+      ],
+      "id": "1377",
+      "published_at": "2026-12-09T07:37:07Z"
+    },
+    {
       "title": "Seasonal Sinus Congestion: A TCM Perspective",
       "path": "/symptoms/sinus/seasonal-sinus-congestion-tcm/",
       "type": "cluster",
@@ -17582,6 +17739,32 @@
       ],
       "id": "1378",
       "published_at": "2026-12-09T14:41:48Z"
+    },
+    {
+      "title": "Stress-Related Digestive Changes: A TCM Map",
+      "path": "/symptoms/digestion/stress-digestion-patterns-tcm/",
+      "type": "cluster",
+      "parent": "digestion",
+      "estimated_read_time": 7,
+      "keywords": [
+        "stress digestion TCM",
+        "gut stress"
+      ],
+      "id": "1379",
+      "published_at": "2026-12-09T21:59:12Z"
+    },
+    {
+      "title": "Cold Feet at Bedtime: Understanding the TCM Pattern Language",
+      "path": "/symptoms/circulation/cold-feet-bedtime-tcm/",
+      "type": "cluster",
+      "parent": "circulation",
+      "estimated_read_time": 7,
+      "keywords": [
+        "cold feet at night",
+        "TCM circulation"
+      ],
+      "id": "1380",
+      "published_at": "2026-12-10T04:28:11Z"
     }
   ]
 }
