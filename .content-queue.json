@@ -1,18 +1,6 @@
 {
   "queue": [
     {
-      "title": "Cycle-Related Headaches: A TCM Timing Guide",
-      "path": "/symptoms/womens-health/cycle-related-headaches-tcm/",
-      "type": "cluster",
-      "parent": "womens-health",
-      "estimated_read_time": 7,
-      "keywords": [
-        "cycle headaches TCM",
-        "period headache patterns"
-      ],
-      "id": "1382"
-    },
-    {
       "title": "Stress Eating Through a TCM Lens",
       "path": "/symptoms/digestion/stress-eating-tcm/",
       "type": "cluster",
@@ -17766,6 +17754,19 @@
       ],
       "id": "1381",
       "published_at": "2026-12-10T12:15:15Z"
+    },
+    {
+      "title": "Cycle-Related Headaches: A TCM Timing Guide",
+      "path": "/symptoms/womens-health/cycle-related-headaches-tcm/",
+      "type": "cluster",
+      "parent": "womens-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "cycle headaches TCM",
+        "period headache patterns"
+      ],
+      "id": "1382",
+      "published_at": "2026-12-10T18:40:55Z"
     }
   ]
 }
