@@ -1,18 +1,6 @@
 {
   "queue": [
     {
-      "title": "Stress Eating Through a TCM Lens",
-      "path": "/symptoms/digestion/stress-eating-tcm/",
-      "type": "cluster",
-      "parent": "digestion",
-      "estimated_read_time": 7,
-      "keywords": [
-        "stress eating TCM",
-        "emotional eating"
-      ],
-      "id": "1383"
-    },
-    {
       "title": "Nighttime Itching: A TCM Pattern Map",
       "path": "/symptoms/skin-conditions/night-itching-tcm/",
       "type": "cluster",
@@ -17767,6 +17755,19 @@
       ],
       "id": "1382",
       "published_at": "2026-12-10T18:40:55Z"
+    },
+    {
+      "title": "Stress Eating Through a TCM Lens",
+      "path": "/symptoms/digestion/stress-eating-tcm/",
+      "type": "cluster",
+      "parent": "digestion",
+      "estimated_read_time": 7,
+      "keywords": [
+        "stress eating TCM",
+        "emotional eating"
+      ],
+      "id": "1383",
+      "published_at": "2026-12-11T00:57:50Z"
     }
   ]
 }
