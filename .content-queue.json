@@ -1,18 +1,6 @@
 {
   "queue": [
     {
-      "title": "Wrist Pain from Keyboard Work: A TCM Perspective",
-      "path": "/symptoms/joint-pain/wrist-pain-keyboard-tcm/",
-      "type": "cluster",
-      "parent": "joint-pain",
-      "estimated_read_time": 7,
-      "keywords": [
-        "keyboard wrist pain TCM",
-        "wrist tension"
-      ],
-      "id": "1386"
-    },
-    {
       "title": "Hip Flexor Tension and the TCM Body Map",
       "path": "/symptoms/joint-pain/hip-flexor-tension-tcm/",
       "type": "cluster",
@@ -17757,6 +17745,19 @@
       ],
       "id": "1385",
       "published_at": "2026-12-15T03:02:25Z"
+    },
+    {
+      "title": "Wrist Pain from Keyboard Work: A TCM Perspective",
+      "path": "/symptoms/joint-pain/wrist-pain-keyboard-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "keyboard wrist pain TCM",
+        "wrist tension"
+      ],
+      "id": "1386",
+      "published_at": "2026-12-15T15:33:27Z"
     }
   ]
 }
