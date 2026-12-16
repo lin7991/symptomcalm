@@ -1,30 +1,6 @@
 {
   "queue": [
     {
-      "title": "Social Anxiety Through a TCM Lens",
-      "path": "/symptoms/mental-emotional-health/social-anxiety-tcm/",
-      "type": "cluster",
-      "parent": "mental-emotional-health",
-      "estimated_read_time": 8,
-      "keywords": [
-        "social anxiety TCM",
-        "social nervousness"
-      ],
-      "id": "1388"
-    },
-    {
-      "title": "Irritability and TCM: Reading the Body's Signals",
-      "path": "/symptoms/mental-emotional-health/irritability-tcm/",
-      "type": "cluster",
-      "parent": "mental-emotional-health",
-      "estimated_read_time": 7,
-      "keywords": [
-        "irritability TCM",
-        "anger and stress"
-      ],
-      "id": "1389"
-    },
-    {
       "title": "Exercise Recovery Through a TCM Lens",
       "path": "/symptoms/fatigue/recovery-after-exercise-tcm/",
       "type": "cluster",
@@ -17759,6 +17735,19 @@
       ],
       "id": "1387",
       "published_at": "2026-12-16T04:26:52Z"
+    },
+    {
+      "title": "Irritability and TCM: Reading the Body's Signals",
+      "path": "/symptoms/mental-emotional-health/irritability-tcm/",
+      "type": "cluster",
+      "parent": "mental-emotional-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "irritability TCM",
+        "anger and stress"
+      ],
+      "id": "1389",
+      "published_at": "2026-12-16T10:56:38Z"
     }
   ]
 }
