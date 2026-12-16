@@ -1,18 +1,6 @@
 {
   "queue": [
     {
-      "title": "Exercise Recovery Through a TCM Lens",
-      "path": "/symptoms/fatigue/recovery-after-exercise-tcm/",
-      "type": "cluster",
-      "parent": "fatigue",
-      "estimated_read_time": 7,
-      "keywords": [
-        "exercise recovery TCM",
-        "post workout fatigue"
-      ],
-      "id": "1390"
-    },
-    {
       "title": "Qi and Blood in TCM: The Body's Delivery Network",
       "path": "/tcm-basics/qi-blood-tcm/",
       "type": "basics",
@@ -17748,6 +17736,19 @@
       ],
       "id": "1389",
       "published_at": "2026-12-16T10:56:38Z"
+    },
+    {
+      "title": "Exercise Recovery Through a TCM Lens",
+      "path": "/symptoms/fatigue/recovery-after-exercise-tcm/",
+      "type": "cluster",
+      "parent": "fatigue",
+      "estimated_read_time": 7,
+      "keywords": [
+        "exercise recovery TCM",
+        "post workout fatigue"
+      ],
+      "id": "1390",
+      "published_at": "2026-12-16T17:45:26Z"
     }
   ]
 }
