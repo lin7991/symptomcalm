@@ -1,18 +1,6 @@
 {
   "queue": [
     {
-      "title": "Qi and Blood in TCM: The Body's Delivery Network",
-      "path": "/tcm-basics/qi-blood-tcm/",
-      "type": "basics",
-      "parent": "",
-      "estimated_read_time": 8,
-      "keywords": [
-        "Qi and Blood TCM",
-        "qi blood relationship"
-      ],
-      "id": "1391"
-    },
-    {
       "title": "Qigong Breathing Basics for Beginners",
       "path": "/treatments/qigong-breathing-basics-tcm/",
       "type": "treatment",
@@ -17749,6 +17737,19 @@
       ],
       "id": "1390",
       "published_at": "2026-12-16T17:45:26Z"
+    },
+    {
+      "title": "Qi and Blood in TCM: The Body's Delivery Network",
+      "path": "/tcm-basics/qi-blood-tcm/",
+      "type": "basics",
+      "parent": "",
+      "estimated_read_time": 8,
+      "keywords": [
+        "Qi and Blood TCM",
+        "qi blood relationship"
+      ],
+      "id": "1391",
+      "published_at": "2026-12-17T00:42:00Z"
     }
   ]
 }
