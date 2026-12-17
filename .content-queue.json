@@ -1,18 +1,6 @@
 {
   "queue": [
     {
-      "title": "Qigong Breathing Basics for Beginners",
-      "path": "/treatments/qigong-breathing-basics-tcm/",
-      "type": "treatment",
-      "parent": "",
-      "estimated_read_time": 7,
-      "keywords": [
-        "qigong breathing",
-        "breathing exercises TCM"
-      ],
-      "id": "1392"
-    },
-    {
       "title": "Tui Na Self-Massage Basics: A Gentle Introduction",
       "path": "/treatments/tui-na-self-massage-basics-tcm/",
       "type": "treatment",
@@ -17750,6 +17738,19 @@
       ],
       "id": "1391",
       "published_at": "2026-12-17T00:42:00Z"
+    },
+    {
+      "title": "Qigong Breathing Basics for Beginners",
+      "path": "/treatments/qigong-breathing-basics-tcm/",
+      "type": "treatment",
+      "parent": "",
+      "estimated_read_time": 7,
+      "keywords": [
+        "qigong breathing",
+        "breathing exercises TCM"
+      ],
+      "id": "1392",
+      "published_at": "2026-12-17T07:04:41Z"
     }
   ]
 }
