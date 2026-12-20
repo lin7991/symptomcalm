@@ -1,123 +1,6 @@
 {
   "queue": [
     {
-      "title": "Moxibustion for Desk-Related Neck Tension: A Gentle TCM Perspective",
-      "path": "/treatments/moxibustion-desk-neck-tension-tcm/",
-      "type": "cluster",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "moxibustion neck tension",
-        "desk neck warmth",
-        "TCM neck care"
-      ],
-      "id": "1398"
-    },
-    {
-      "title": "Moxibustion for Evening Wind-Down: Warmth, Routine, and TCM Theory",
-      "path": "/treatments/moxibustion-evening-wind-down-tcm/",
-      "type": "cluster",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "moxibustion evening routine",
-        "warmth relaxation TCM",
-        "moxa wind down"
-      ],
-      "id": "1399"
-    },
-    {
-      "title": "Acupressure for Morning Jaw Tension: A TCM Self-Care Guide",
-      "path": "/treatments/acupressure-morning-jaw-tension-tcm/",
-      "type": "cluster",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "morning jaw tension acupressure",
-        "TMJ self care TCM",
-        "jaw relaxation points"
-      ],
-      "id": "1400"
-    },
-    {
-      "title": "Qigong for Travel Recovery: A Gentle Movement Map for Long Journeys",
-      "path": "/treatments/qigong-travel-recovery-tcm/",
-      "type": "cluster",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "qigong after travel",
-        "travel recovery movement",
-        "TCM travel fatigue"
-      ],
-      "id": "1401"
-    },
-    {
-      "title": "Warm Meals for Winter Digestion: A TCM Food-Energetics Guide",
-      "path": "/treatments/warm-meals-winter-digestion-tcm/",
-      "type": "cluster",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "winter digestion TCM",
-        "warm meals digestion",
-        "food energetics winter"
-      ],
-      "id": "1402"
-    },
-    {
-      "title": "What Is the Lung Channel in TCM? A Western-Friendly Map",
-      "path": "/tcm-basics/lung-channel-tcm-explained/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 8,
-      "keywords": [
-        "Lung channel TCM",
-        "Lung meridian explained",
-        "TCM channels"
-      ],
-      "id": "1403"
-    },
-    {
-      "title": "What Is Liver Blood in TCM? The Body's Nourishing Reserve",
-      "path": "/tcm-basics/liver-blood-explained-tcm/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 8,
-      "keywords": [
-        "Liver Blood TCM",
-        "Liver Blood deficiency",
-        "TCM nourishing reserve"
-      ],
-      "id": "1404"
-    },
-    {
-      "title": "The TCM View of Rest Days: Why Recovery Is an Active Practice",
-      "path": "/tcm-basics/rest-days-tcm/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "rest days TCM",
-        "TCM recovery",
-        "rest and exercise"
-      ],
-      "id": "1405"
-    },
-    {
-      "title": "Seasonal Transitions and Sleep: A TCM Rhythm Guide",
-      "path": "/tcm-basics/seasonal-sleep-rhythm-tcm/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "seasonal sleep TCM",
-        "sleep rhythm seasons",
-        "TCM seasonal living"
-      ],
-      "id": "1406"
-    },
-    {
       "title": "Why Stress Can Feel Heavy: A TCM Perspective on Emotional Dampness",
       "path": "/symptoms/stress/emotional-heaviness-tcm/",
       "type": "cluster",
@@ -17951,6 +17834,118 @@
       ],
       "id": "1397",
       "published_at": "2026-12-18T14:46:14Z"
+    },
+    {
+      "title": "Moxibustion for Desk-Related Neck Tension: A Gentle TCM Perspective",
+      "path": "/treatments/moxibustion-desk-neck-tension-tcm/",
+      "type": "cluster",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "moxibustion neck tension",
+        "desk neck warmth",
+        "TCM neck care"
+      ],
+      "id": "1398",
+      "published_at": "2026-12-19T00:23:11Z"
+    },
+    {
+      "title": "Moxibustion for Evening Wind-Down: Warmth, Routine, and TCM Theory",
+      "path": "/treatments/moxibustion-evening-wind-down-tcm/",
+      "type": "cluster",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "moxibustion evening routine",
+        "warmth relaxation TCM",
+        "moxa wind down"
+      ],
+      "id": "1399",
+      "published_at": "2026-12-19T06:29:47Z"
+    },
+    {
+      "title": "Acupressure for Morning Jaw Tension: A TCM Self-Care Guide",
+      "path": "/treatments/acupressure-morning-jaw-tension-tcm/",
+      "type": "cluster",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "morning jaw tension acupressure",
+        "TMJ self care TCM",
+        "jaw relaxation points"
+      ],
+      "id": "1400",
+      "published_at": "2026-12-19T12:36:25Z"
+    },
+    {
+      "title": "Qigong for Travel Recovery: A Gentle Movement Map for Long Journeys",
+      "path": "/treatments/qigong-travel-recovery-tcm/",
+      "type": "cluster",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "qigong after travel",
+        "travel recovery movement",
+        "TCM travel fatigue"
+      ],
+      "id": "1401",
+      "published_at": "2026-12-19T18:43:28Z"
+    },
+    {
+      "title": "Warm Meals for Winter Digestion: A TCM Food-Energetics Guide",
+      "path": "/treatments/warm-meals-winter-digestion-tcm/",
+      "type": "cluster",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "winter digestion TCM",
+        "warm meals digestion",
+        "food energetics winter"
+      ],
+      "id": "1402",
+      "published_at": "2026-12-20T00:55:10Z"
+    },
+    {
+      "title": "What Is the Lung Channel in TCM? A Western-Friendly Map",
+      "path": "/tcm-basics/lung-channel-tcm-explained/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 8,
+      "keywords": [
+        "Lung channel TCM",
+        "Lung meridian explained",
+        "TCM channels"
+      ],
+      "id": "1403",
+      "published_at": "2026-12-20T07:12:23Z"
+    },
+    {
+      "title": "The TCM View of Rest Days: Why Recovery Is an Active Practice",
+      "path": "/tcm-basics/rest-days-tcm/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "rest days TCM",
+        "TCM recovery",
+        "rest and exercise"
+      ],
+      "id": "1405",
+      "published_at": "2026-12-20T13:25:01Z"
+    },
+    {
+      "title": "Seasonal Transitions and Sleep: A TCM Rhythm Guide",
+      "path": "/tcm-basics/seasonal-sleep-rhythm-tcm/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "seasonal sleep TCM",
+        "sleep rhythm seasons",
+        "TCM seasonal living"
+      ],
+      "id": "1406",
+      "published_at": "2026-12-20T19:35:25Z"
     }
   ]
 }
