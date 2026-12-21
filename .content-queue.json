@@ -1,45 +1,6 @@
 {
   "queue": [
     {
-      "title": "Why Stress Can Feel Heavy: A TCM Perspective on Emotional Dampness",
-      "path": "/symptoms/stress/emotional-heaviness-tcm/",
-      "type": "cluster",
-      "parent": "stress",
-      "estimated_read_time": 7,
-      "keywords": [
-        "stress feels heavy",
-        "emotional heaviness TCM",
-        "Dampness stress"
-      ],
-      "id": "1407"
-    },
-    {
-      "title": "Afternoon Headaches and Screen Time: A TCM Pattern Guide",
-      "path": "/symptoms/headaches/afternoon-screen-headaches-tcm/",
-      "type": "cluster",
-      "parent": "headaches",
-      "estimated_read_time": 7,
-      "keywords": [
-        "afternoon screen headaches",
-        "screen time headache TCM",
-        "headache patterns"
-      ],
-      "id": "1408"
-    },
-    {
-      "title": "Cold Hands During Exercise: A TCM Perspective on Circulation and Warmth",
-      "path": "/symptoms/circulation/cold-hands-exercise-tcm/",
-      "type": "cluster",
-      "parent": "circulation",
-      "estimated_read_time": 7,
-      "keywords": [
-        "cold hands exercise",
-        "exercise circulation TCM",
-        "cold extremities"
-      ],
-      "id": "1409"
-    },
-    {
       "title": "PMS Thirst and Dryness: A TCM Pattern Map",
       "path": "/symptoms/womens-health/pms-thirst-dryness-tcm/",
       "type": "cluster",
@@ -77,6 +38,201 @@
         "digestion fluid signals"
       ],
       "id": "1412"
+    },
+    {
+      "title": "Sensitive Skin and TCM: A Barrier-and-Wind Perspective",
+      "path": "/symptoms/skin-conditions/skin-sensitivity-tcm/",
+      "type": "cluster",
+      "parent": "skin-conditions",
+      "estimated_read_time": 7,
+      "keywords": [
+        "sensitive skin TCM",
+        "skin reactivity",
+        "TCM skin support"
+      ],
+      "id": "1413"
+    },
+    {
+      "title": "Workday Overload and TCM: When the Mind Never Downshifts",
+      "path": "/symptoms/stress/workday-overload-tcm/",
+      "type": "cluster",
+      "parent": "stress",
+      "estimated_read_time": 7,
+      "keywords": [
+        "workday stress TCM",
+        "mental overload",
+        "stress recovery"
+      ],
+      "id": "1414"
+    },
+    {
+      "title": "Bitter Taste in the Mouth: A TCM Perspective",
+      "path": "/symptoms/digestion/bitter-taste-tcm/",
+      "type": "cluster",
+      "parent": "digestion",
+      "estimated_read_time": 6,
+      "keywords": [
+        "bitter taste mouth TCM",
+        "bitter mouth",
+        "TCM digestion"
+      ],
+      "id": "1415"
+    },
+    {
+      "title": "Temperature-Sensitive Hands and Feet: A TCM Pattern Map",
+      "path": "/symptoms/circulation/temperature-sensitive-extremities-tcm/",
+      "type": "cluster",
+      "parent": "circulation",
+      "estimated_read_time": 7,
+      "keywords": [
+        "cold extremities TCM",
+        "temperature sensitive hands feet",
+        "circulation"
+      ],
+      "id": "1416"
+    },
+    {
+      "title": "Sinus Drainage and TCM: A Pressure-and-Flow Lens",
+      "path": "/symptoms/sinus-health/sinus-drainage-flow-tcm/",
+      "type": "cluster",
+      "parent": "sinus-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "sinus drainage TCM",
+        "sinus flow",
+        "sinus pressure support"
+      ],
+      "id": "1417"
+    },
+    {
+      "title": "TCM and Afternoon Sluggishness: A Meal-Timing Lens",
+      "path": "/symptoms/fatigue/afternoon-sluggishness-tcm/",
+      "type": "cluster",
+      "parent": "fatigue",
+      "estimated_read_time": 7,
+      "keywords": [
+        "afternoon sluggishness TCM",
+        "post lunch fatigue",
+        "meal timing"
+      ],
+      "id": "1418"
+    },
+    {
+      "title": "Shoulder Blade Pain and TCM Channel Mapping",
+      "path": "/symptoms/joint-pain/shoulder-blade-pain-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "shoulder blade pain TCM",
+        "upper back pain",
+        "meridian mapping"
+      ],
+      "id": "1419"
+    },
+    {
+      "title": "Cold Hands During Stress: A TCM Nervous-System Lens",
+      "path": "/symptoms/stress/cold-hands-stress-tcm/",
+      "type": "cluster",
+      "parent": "stress",
+      "estimated_read_time": 7,
+      "keywords": [
+        "cold hands stress",
+        "cold hands TCM",
+        "stress response"
+      ],
+      "id": "1420"
+    },
+    {
+      "title": "TCM Basics: What Is Shen? The Mind-Body Signal System",
+      "path": "/tcm-basics/shen-mind-body-tcm/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Shen TCM",
+        "mind body TCM",
+        "Chinese medicine Shen"
+      ],
+      "id": "1421"
+    },
+    {
+      "title": "TCM Basics: Damp-Heat as a Sticky Climate Pattern",
+      "path": "/tcm-basics/damp-heat-climate-pattern/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "damp heat TCM",
+        "damp heat explained",
+        "TCM patterns"
+      ],
+      "id": "1422"
+    },
+    {
+      "title": "Acupressure for Screen-Related Neck Tension",
+      "path": "/treatments/acupressure-screen-neck-tension/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "acupressure neck tension",
+        "screen neck strain",
+        "pressure points neck"
+      ],
+      "id": "1423"
+    },
+    {
+      "title": "Moxibustion Basics: How Heat Is Used in TCM Theory",
+      "path": "/treatments/moxibustion-heat-basics/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "moxibustion basics",
+        "moxa heat TCM",
+        "moxibustion safety"
+      ],
+      "id": "1424"
+    },
+    {
+      "title": "Qigong for Desk-Bound Bodies: A Five-Minute Reset",
+      "path": "/treatments/qigong-desk-reset/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "qigong desk reset",
+        "qigong mobility",
+        "desk body tension"
+      ],
+      "id": "1425"
+    },
+    {
+      "title": "TCM Food Energetics: Warm, Cool, and Neutral Foods",
+      "path": "/tcm-basics/food-energetics-temperature/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "TCM food energetics",
+        "warming foods TCM",
+        "cooling foods theory"
+      ],
+      "id": "1426"
+    },
+    {
+      "title": "TCM Basics: Luo Vessels and the Body's Side Roads",
+      "path": "/tcm-basics/luo-vessels-explained/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "luo vessels TCM",
+        "collateral vessels",
+        "TCM meridian network"
+      ],
+      "id": "1427"
     }
   ],
   "published": [
@@ -17946,6 +18102,48 @@
       ],
       "id": "1406",
       "published_at": "2026-12-20T19:35:25Z"
+    },
+    {
+      "title": "Why Stress Can Feel Heavy: A TCM Perspective on Emotional Dampness",
+      "path": "/symptoms/stress/emotional-heaviness-tcm/",
+      "type": "cluster",
+      "parent": "stress",
+      "estimated_read_time": 7,
+      "keywords": [
+        "stress feels heavy",
+        "emotional heaviness TCM",
+        "Dampness stress"
+      ],
+      "id": "1407",
+      "published_at": "2026-12-21T01:48:56Z"
+    },
+    {
+      "title": "Afternoon Headaches and Screen Time: A TCM Pattern Guide",
+      "path": "/symptoms/headaches/afternoon-screen-headaches-tcm/",
+      "type": "cluster",
+      "parent": "headaches",
+      "estimated_read_time": 7,
+      "keywords": [
+        "afternoon screen headaches",
+        "screen time headache TCM",
+        "headache patterns"
+      ],
+      "id": "1408",
+      "published_at": "2026-12-21T14:07:32Z"
+    },
+    {
+      "title": "Cold Hands During Exercise: A TCM Perspective on Circulation and Warmth",
+      "path": "/symptoms/circulation/cold-hands-exercise-tcm/",
+      "type": "cluster",
+      "parent": "circulation",
+      "estimated_read_time": 7,
+      "keywords": [
+        "cold hands exercise",
+        "exercise circulation TCM",
+        "cold extremities"
+      ],
+      "id": "1409",
+      "published_at": "2026-12-21T20:22:39Z"
     }
   ]
 }
