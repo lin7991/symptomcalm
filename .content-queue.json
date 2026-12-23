@@ -1,84 +1,6 @@
 {
   "queue": [
     {
-      "title": "PMS Thirst and Dryness: A TCM Pattern Map",
-      "path": "/symptoms/womens-health/pms-thirst-dryness-tcm/",
-      "type": "cluster",
-      "parent": "womens-health",
-      "estimated_read_time": 7,
-      "keywords": [
-        "PMS thirst",
-        "premenstrual dryness TCM",
-        "PMS pattern map"
-      ],
-      "id": "1410"
-    },
-    {
-      "title": "Winter Itchy Scalp: A TCM Guide to Dryness, Wind, and Skin Care",
-      "path": "/symptoms/skin-conditions/winter-itchy-scalp-tcm/",
-      "type": "cluster",
-      "parent": "skin-conditions",
-      "estimated_read_time": 7,
-      "keywords": [
-        "winter itchy scalp",
-        "dry scalp TCM",
-        "scalp itch skin care"
-      ],
-      "id": "1411"
-    },
-    {
-      "title": "Post-Meal Thirst: A TCM Perspective on Digestion and Fluid Signals",
-      "path": "/symptoms/digestion/post-meal-thirst-tcm/",
-      "type": "cluster",
-      "parent": "digestion",
-      "estimated_read_time": 7,
-      "keywords": [
-        "thirst after eating",
-        "post meal thirst TCM",
-        "digestion fluid signals"
-      ],
-      "id": "1412"
-    },
-    {
-      "title": "Sensitive Skin and TCM: A Barrier-and-Wind Perspective",
-      "path": "/symptoms/skin-conditions/skin-sensitivity-tcm/",
-      "type": "cluster",
-      "parent": "skin-conditions",
-      "estimated_read_time": 7,
-      "keywords": [
-        "sensitive skin TCM",
-        "skin reactivity",
-        "TCM skin support"
-      ],
-      "id": "1413"
-    },
-    {
-      "title": "Workday Overload and TCM: When the Mind Never Downshifts",
-      "path": "/symptoms/stress/workday-overload-tcm/",
-      "type": "cluster",
-      "parent": "stress",
-      "estimated_read_time": 7,
-      "keywords": [
-        "workday stress TCM",
-        "mental overload",
-        "stress recovery"
-      ],
-      "id": "1414"
-    },
-    {
-      "title": "Bitter Taste in the Mouth: A TCM Perspective",
-      "path": "/symptoms/digestion/bitter-taste-tcm/",
-      "type": "cluster",
-      "parent": "digestion",
-      "estimated_read_time": 6,
-      "keywords": [
-        "bitter taste mouth TCM",
-        "bitter mouth",
-        "TCM digestion"
-      ],
-      "id": "1415"
-    },
-    {
       "title": "Temperature-Sensitive Hands and Feet: A TCM Pattern Map",
       "path": "/symptoms/circulation/temperature-sensitive-extremities-tcm/",
       "type": "cluster",
@@ -18144,6 +18066,90 @@
       ],
       "id": "1409",
       "published_at": "2026-12-21T20:22:39Z"
+    },
+    {
+      "title": "PMS Thirst and Dryness: A TCM Pattern Map",
+      "path": "/symptoms/womens-health/pms-thirst-dryness-tcm/",
+      "type": "cluster",
+      "parent": "womens-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "PMS thirst",
+        "premenstrual dryness TCM",
+        "PMS pattern map"
+      ],
+      "id": "1410",
+      "published_at": "2026-12-22T02:35:56Z"
+    },
+    {
+      "title": "Winter Itchy Scalp: A TCM Guide to Dryness, Wind, and Skin Care",
+      "path": "/symptoms/skin-conditions/winter-itchy-scalp-tcm/",
+      "type": "cluster",
+      "parent": "skin-conditions",
+      "estimated_read_time": 7,
+      "keywords": [
+        "winter itchy scalp",
+        "dry scalp TCM",
+        "scalp itch skin care"
+      ],
+      "id": "1411",
+      "published_at": "2026-12-22T08:47:19Z"
+    },
+    {
+      "title": "Post-Meal Thirst: A TCM Perspective on Digestion and Fluid Signals",
+      "path": "/symptoms/digestion/post-meal-thirst-tcm/",
+      "type": "cluster",
+      "parent": "digestion",
+      "estimated_read_time": 7,
+      "keywords": [
+        "thirst after eating",
+        "post meal thirst TCM",
+        "digestion fluid signals"
+      ],
+      "id": "1412",
+      "published_at": "2026-12-22T14:57:02Z"
+    },
+    {
+      "title": "Sensitive Skin and TCM: A Barrier-and-Wind Perspective",
+      "path": "/symptoms/skin-conditions/skin-sensitivity-tcm/",
+      "type": "cluster",
+      "parent": "skin-conditions",
+      "estimated_read_time": 7,
+      "keywords": [
+        "sensitive skin TCM",
+        "skin reactivity",
+        "TCM skin support"
+      ],
+      "id": "1413",
+      "published_at": "2026-12-22T21:08:45Z"
+    },
+    {
+      "title": "Workday Overload and TCM: When the Mind Never Downshifts",
+      "path": "/symptoms/stress/workday-overload-tcm/",
+      "type": "cluster",
+      "parent": "stress",
+      "estimated_read_time": 7,
+      "keywords": [
+        "workday stress TCM",
+        "mental overload",
+        "stress recovery"
+      ],
+      "id": "1414",
+      "published_at": "2026-12-23T03:17:02Z"
+    },
+    {
+      "title": "Bitter Taste in the Mouth: A TCM Perspective",
+      "path": "/symptoms/digestion/bitter-taste-tcm/",
+      "type": "cluster",
+      "parent": "digestion",
+      "estimated_read_time": 6,
+      "keywords": [
+        "bitter taste mouth TCM",
+        "bitter mouth",
+        "TCM digestion"
+      ],
+      "id": "1415",
+      "published_at": "2026-12-23T09:23:58Z"
     }
   ]
 }
