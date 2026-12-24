@@ -1,71 +1,6 @@
 {
   "queue": [
     {
-      "title": "Temperature-Sensitive Hands and Feet: A TCM Pattern Map",
-      "path": "/symptoms/circulation/temperature-sensitive-extremities-tcm/",
-      "type": "cluster",
-      "parent": "circulation",
-      "estimated_read_time": 7,
-      "keywords": [
-        "cold extremities TCM",
-        "temperature sensitive hands feet",
-        "circulation"
-      ],
-      "id": "1416"
-    },
-    {
-      "title": "Sinus Drainage and TCM: A Pressure-and-Flow Lens",
-      "path": "/symptoms/sinus-health/sinus-drainage-flow-tcm/",
-      "type": "cluster",
-      "parent": "sinus-health",
-      "estimated_read_time": 7,
-      "keywords": [
-        "sinus drainage TCM",
-        "sinus flow",
-        "sinus pressure support"
-      ],
-      "id": "1417"
-    },
-    {
-      "title": "TCM and Afternoon Sluggishness: A Meal-Timing Lens",
-      "path": "/symptoms/fatigue/afternoon-sluggishness-tcm/",
-      "type": "cluster",
-      "parent": "fatigue",
-      "estimated_read_time": 7,
-      "keywords": [
-        "afternoon sluggishness TCM",
-        "post lunch fatigue",
-        "meal timing"
-      ],
-      "id": "1418"
-    },
-    {
-      "title": "Shoulder Blade Pain and TCM Channel Mapping",
-      "path": "/symptoms/joint-pain/shoulder-blade-pain-tcm/",
-      "type": "cluster",
-      "parent": "joint-pain",
-      "estimated_read_time": 7,
-      "keywords": [
-        "shoulder blade pain TCM",
-        "upper back pain",
-        "meridian mapping"
-      ],
-      "id": "1419"
-    },
-    {
-      "title": "Cold Hands During Stress: A TCM Nervous-System Lens",
-      "path": "/symptoms/stress/cold-hands-stress-tcm/",
-      "type": "cluster",
-      "parent": "stress",
-      "estimated_read_time": 7,
-      "keywords": [
-        "cold hands stress",
-        "cold hands TCM",
-        "stress response"
-      ],
-      "id": "1420"
-    },
-    {
       "title": "TCM Basics: What Is Shen? The Mind-Body Signal System",
       "path": "/tcm-basics/shen-mind-body-tcm/",
       "type": "tcm-basics",
@@ -18150,6 +18085,62 @@
       ],
       "id": "1415",
       "published_at": "2026-12-23T09:23:58Z"
+    },
+    {
+      "title": "Sinus Drainage and TCM: A Pressure-and-Flow Lens",
+      "path": "/symptoms/sinus-health/sinus-drainage-flow-tcm/",
+      "type": "cluster",
+      "parent": "sinus-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "sinus drainage TCM",
+        "sinus flow",
+        "sinus pressure support"
+      ],
+      "id": "1417",
+      "published_at": "2026-12-23T15:53:57Z"
+    },
+    {
+      "title": "TCM and Afternoon Sluggishness: A Meal-Timing Lens",
+      "path": "/symptoms/fatigue/afternoon-sluggishness-tcm/",
+      "type": "cluster",
+      "parent": "fatigue",
+      "estimated_read_time": 7,
+      "keywords": [
+        "afternoon sluggishness TCM",
+        "post lunch fatigue",
+        "meal timing"
+      ],
+      "id": "1418",
+      "published_at": "2026-12-23T22:08:35Z"
+    },
+    {
+      "title": "Shoulder Blade Pain and TCM Channel Mapping",
+      "path": "/symptoms/joint-pain/shoulder-blade-pain-tcm/",
+      "type": "cluster",
+      "parent": "joint-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "shoulder blade pain TCM",
+        "upper back pain",
+        "meridian mapping"
+      ],
+      "id": "1419",
+      "published_at": "2026-12-24T04:13:33Z"
+    },
+    {
+      "title": "Cold Hands During Stress: A TCM Nervous-System Lens",
+      "path": "/symptoms/stress/cold-hands-stress-tcm/",
+      "type": "cluster",
+      "parent": "stress",
+      "estimated_read_time": 7,
+      "keywords": [
+        "cold hands stress",
+        "cold hands TCM",
+        "stress response"
+      ],
+      "id": "1420",
+      "published_at": "2026-12-24T10:23:07Z"
     }
   ]
 }
