@@ -1,58 +1,6 @@
 {
   "queue": [
     {
-      "title": "TCM Basics: What Is Shen? The Mind-Body Signal System",
-      "path": "/tcm-basics/shen-mind-body-tcm/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "Shen TCM",
-        "mind body TCM",
-        "Chinese medicine Shen"
-      ],
-      "id": "1421"
-    },
-    {
-      "title": "TCM Basics: Damp-Heat as a Sticky Climate Pattern",
-      "path": "/tcm-basics/damp-heat-climate-pattern/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "damp heat TCM",
-        "damp heat explained",
-        "TCM patterns"
-      ],
-      "id": "1422"
-    },
-    {
-      "title": "Acupressure for Screen-Related Neck Tension",
-      "path": "/treatments/acupressure-screen-neck-tension/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "acupressure neck tension",
-        "screen neck strain",
-        "pressure points neck"
-      ],
-      "id": "1423"
-    },
-    {
-      "title": "Moxibustion Basics: How Heat Is Used in TCM Theory",
-      "path": "/treatments/moxibustion-heat-basics/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "moxibustion basics",
-        "moxa heat TCM",
-        "moxibustion safety"
-      ],
-      "id": "1424"
-    },
-    {
       "title": "Qigong for Desk-Bound Bodies: A Five-Minute Reset",
       "path": "/treatments/qigong-desk-reset/",
       "type": "treatment",
@@ -90,6 +38,186 @@
         "TCM meridian network"
       ],
       "id": "1427"
+    },
+    {
+      "title": "Gua Sha for Facial Relaxation: A Gentle TCM Home Guide",
+      "path": "/treatments/gua-sha-facial-relaxation/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "gua sha jaw tension",
+        "TMJ self-care TCM"
+      ],
+      "id": "1428"
+    },
+    {
+      "title": "Acupressure for Heavy Legs After Sitting: A TCM Guide",
+      "path": "/treatments/acupressure-heavy-legs/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "acupressure heavy legs",
+        "sitting circulation TCM"
+      ],
+      "id": "1429"
+    },
+    {
+      "title": "Moxibustion and Cold Feet: Understanding Warmth in TCM Theory",
+      "path": "/treatments/moxibustion-cold-feet/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "moxibustion cold feet",
+        "TCM warmth"
+      ],
+      "id": "1430"
+    },
+    {
+      "title": "Tui Na for Hip Mobility: A Practical TCM Guide",
+      "path": "/treatments/tui-na-hip-mobility/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "tui na wrist tension",
+        "forearm massage TCM"
+      ],
+      "id": "1431"
+    },
+    {
+      "title": "Qigong for Posture Awareness: A Five-Minute Body Scan",
+      "path": "/treatments/qigong-posture-awareness/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "qigong posture",
+        "body awareness exercise"
+      ],
+      "id": "1432"
+    },
+    {
+      "title": "The TCM Five-Element Seasons Map: A Practical Introduction",
+      "path": "/tcm-basics/five-elements-seasons-map/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "five elements seasons",
+        "TCM seasonal living"
+      ],
+      "id": "1433"
+    },
+    {
+      "title": "TCM Basics: What Are Jing-Well Points?",
+      "path": "/tcm-basics/jing-well-points-explained/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 6,
+      "keywords": [
+        "jing well points",
+        "acupuncture point categories"
+      ],
+      "id": "1434"
+    },
+    {
+      "title": "TCM Basics: Qi and Blood as a Delivery Network",
+      "path": "/tcm-basics/qi-blood-delivery-network/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 6,
+      "keywords": [
+        "zong qi",
+        "chest qi TCM"
+      ],
+      "id": "1435"
+    },
+    {
+      "title": "Indoor Allergy Congestion: A TCM Environment-and-Pattern Guide",
+      "path": "/symptoms/allergies/indoor-allergy-congestion-tcm/",
+      "type": "cluster",
+      "parent": "allergies",
+      "estimated_read_time": 7,
+      "keywords": [
+        "pollen season fatigue",
+        "seasonal allergies fatigue TCM"
+      ],
+      "id": "1436"
+    },
+    {
+      "title": "Sinus Pressure After Flying: A TCM Flow Perspective",
+      "path": "/symptoms/sinus-health/sinus-pressure-flying-tcm/",
+      "type": "cluster",
+      "parent": "sinus-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "sinus pressure flying",
+        "air travel sinus pressure TCM"
+      ],
+      "id": "1437"
+    },
+    {
+      "title": "Menstrual Mood Swings: A TCM Timing and Liver-Qi Guide",
+      "path": "/symptoms/womens-health/menstrual-mood-swings-tcm/",
+      "type": "cluster",
+      "parent": "womens-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "period bloating TCM",
+        "menstrual digestion"
+      ],
+      "id": "1438"
+    },
+    {
+      "title": "Weather-Sensitive Eczema: A TCM Lens on Wind, Dryness, and Skin",
+      "path": "/symptoms/skin-conditions/weather-sensitive-eczema-tcm/",
+      "type": "cluster",
+      "parent": "skin-conditions",
+      "estimated_read_time": 7,
+      "keywords": [
+        "weather sensitive eczema",
+        "eczema dryness TCM"
+      ],
+      "id": "1439"
+    },
+    {
+      "title": "Standing Desk Back Tension: A TCM Posture and Flow Guide",
+      "path": "/symptoms/back-pain/standing-desk-back-tension-tcm/",
+      "type": "cluster",
+      "parent": "back-pain",
+      "estimated_read_time": 7,
+      "keywords": [
+        "standing desk back pain",
+        "posture TCM"
+      ],
+      "id": "1440"
+    },
+    {
+      "title": "Early-Evening Sleepiness: A TCM Rhythm and Energy Guide",
+      "path": "/symptoms/insomnia/early-evening-sleepiness-tcm/",
+      "type": "cluster",
+      "parent": "insomnia",
+      "estimated_read_time": 7,
+      "keywords": [
+        "early evening sleepiness",
+        "circadian rhythm TCM"
+      ],
+      "id": "1441"
+    },
+    {
+      "title": "Slow Eating and Digestion: A TCM Mindful Meal Guide",
+      "path": "/symptoms/digestion/slow-eating-digestion-tcm/",
+      "type": "cluster",
+      "parent": "digestion",
+      "estimated_read_time": 7,
+      "keywords": [
+        "slow eating digestion",
+        "mindful meals TCM"
+      ],
+      "id": "1442"
     }
   ],
   "published": [
@@ -18141,6 +18269,62 @@
       ],
       "id": "1420",
       "published_at": "2026-12-24T10:23:07Z"
+    },
+    {
+      "title": "TCM Basics: What Is Shen? The Mind-Body Signal System",
+      "path": "/tcm-basics/shen-mind-body-tcm/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "Shen TCM",
+        "mind body TCM",
+        "Chinese medicine Shen"
+      ],
+      "id": "1421",
+      "published_at": "2026-12-24T16:37:21Z"
+    },
+    {
+      "title": "TCM Basics: Damp-Heat as a Sticky Climate Pattern",
+      "path": "/tcm-basics/damp-heat-climate-pattern/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "damp heat TCM",
+        "damp heat explained",
+        "TCM patterns"
+      ],
+      "id": "1422",
+      "published_at": "2026-12-24T22:48:40Z"
+    },
+    {
+      "title": "Acupressure for Screen-Related Neck Tension",
+      "path": "/treatments/acupressure-screen-neck-tension/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "acupressure neck tension",
+        "screen neck strain",
+        "pressure points neck"
+      ],
+      "id": "1423",
+      "published_at": "2026-12-25T04:57:52Z"
+    },
+    {
+      "title": "Moxibustion Basics: How Heat Is Used in TCM Theory",
+      "path": "/treatments/moxibustion-heat-basics/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "moxibustion basics",
+        "moxa heat TCM",
+        "moxibustion safety"
+      ],
+      "id": "1424",
+      "published_at": "2026-12-25T23:11:49Z"
     }
   ]
 }
