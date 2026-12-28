@@ -1,165 +1,6 @@
 {
   "queue": [
     {
-      "title": "Qigong for Desk-Bound Bodies: A Five-Minute Reset",
-      "path": "/treatments/qigong-desk-reset/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 6,
-      "keywords": [
-        "qigong desk reset",
-        "qigong mobility",
-        "desk body tension"
-      ],
-      "id": "1425"
-    },
-    {
-      "title": "TCM Food Energetics: Warm, Cool, and Neutral Foods",
-      "path": "/tcm-basics/food-energetics-temperature/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "TCM food energetics",
-        "warming foods TCM",
-        "cooling foods theory"
-      ],
-      "id": "1426"
-    },
-    {
-      "title": "TCM Basics: Luo Vessels and the Body's Side Roads",
-      "path": "/tcm-basics/luo-vessels-explained/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "luo vessels TCM",
-        "collateral vessels",
-        "TCM meridian network"
-      ],
-      "id": "1427"
-    },
-    {
-      "title": "Gua Sha for Facial Relaxation: A Gentle TCM Home Guide",
-      "path": "/treatments/gua-sha-facial-relaxation/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "gua sha jaw tension",
-        "TMJ self-care TCM"
-      ],
-      "id": "1428"
-    },
-    {
-      "title": "Acupressure for Heavy Legs After Sitting: A TCM Guide",
-      "path": "/treatments/acupressure-heavy-legs/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "acupressure heavy legs",
-        "sitting circulation TCM"
-      ],
-      "id": "1429"
-    },
-    {
-      "title": "Moxibustion and Cold Feet: Understanding Warmth in TCM Theory",
-      "path": "/treatments/moxibustion-cold-feet/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "moxibustion cold feet",
-        "TCM warmth"
-      ],
-      "id": "1430"
-    },
-    {
-      "title": "Tui Na for Hip Mobility: A Practical TCM Guide",
-      "path": "/treatments/tui-na-hip-mobility/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 7,
-      "keywords": [
-        "tui na wrist tension",
-        "forearm massage TCM"
-      ],
-      "id": "1431"
-    },
-    {
-      "title": "Qigong for Posture Awareness: A Five-Minute Body Scan",
-      "path": "/treatments/qigong-posture-awareness/",
-      "type": "treatment",
-      "parent": "treatments",
-      "estimated_read_time": 6,
-      "keywords": [
-        "qigong posture",
-        "body awareness exercise"
-      ],
-      "id": "1432"
-    },
-    {
-      "title": "The TCM Five-Element Seasons Map: A Practical Introduction",
-      "path": "/tcm-basics/five-elements-seasons-map/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 7,
-      "keywords": [
-        "five elements seasons",
-        "TCM seasonal living"
-      ],
-      "id": "1433"
-    },
-    {
-      "title": "TCM Basics: What Are Jing-Well Points?",
-      "path": "/tcm-basics/jing-well-points-explained/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 6,
-      "keywords": [
-        "jing well points",
-        "acupuncture point categories"
-      ],
-      "id": "1434"
-    },
-    {
-      "title": "TCM Basics: Qi and Blood as a Delivery Network",
-      "path": "/tcm-basics/qi-blood-delivery-network/",
-      "type": "tcm-basics",
-      "parent": "tcm-basics",
-      "estimated_read_time": 6,
-      "keywords": [
-        "zong qi",
-        "chest qi TCM"
-      ],
-      "id": "1435"
-    },
-    {
-      "title": "Indoor Allergy Congestion: A TCM Environment-and-Pattern Guide",
-      "path": "/symptoms/allergies/indoor-allergy-congestion-tcm/",
-      "type": "cluster",
-      "parent": "allergies",
-      "estimated_read_time": 7,
-      "keywords": [
-        "pollen season fatigue",
-        "seasonal allergies fatigue TCM"
-      ],
-      "id": "1436"
-    },
-    {
-      "title": "Sinus Pressure After Flying: A TCM Flow Perspective",
-      "path": "/symptoms/sinus-health/sinus-pressure-flying-tcm/",
-      "type": "cluster",
-      "parent": "sinus-health",
-      "estimated_read_time": 7,
-      "keywords": [
-        "sinus pressure flying",
-        "air travel sinus pressure TCM"
-      ],
-      "id": "1437"
-    },
-    {
       "title": "Menstrual Mood Swings: A TCM Timing and Liver-Qi Guide",
       "path": "/symptoms/womens-health/menstrual-mood-swings-tcm/",
       "type": "cluster",
@@ -18325,6 +18166,125 @@
       ],
       "id": "1424",
       "published_at": "2026-12-25T23:11:49Z"
+    },
+    {
+      "title": "Qigong for Desk-Bound Bodies: A Five-Minute Reset",
+      "path": "/treatments/qigong-desk-reset/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "qigong desk reset",
+        "qigong mobility",
+        "desk body tension"
+      ],
+      "id": "1425",
+      "published_at": "2026-12-26T05:23:37Z"
+    },
+    {
+      "title": "TCM Food Energetics: Warm, Cool, and Neutral Foods",
+      "path": "/tcm-basics/food-energetics-temperature/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 7,
+      "keywords": [
+        "TCM food energetics",
+        "warming foods TCM",
+        "cooling foods theory"
+      ],
+      "id": "1426",
+      "published_at": "2026-12-26T11:35:27Z"
+    },
+    {
+      "title": "Acupressure for Heavy Legs After Sitting: A TCM Guide",
+      "path": "/treatments/acupressure-heavy-legs/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "acupressure heavy legs",
+        "sitting circulation TCM"
+      ],
+      "id": "1429",
+      "published_at": "2026-12-26T17:52:50Z"
+    },
+    {
+      "title": "Tui Na for Hip Mobility: A Practical TCM Guide",
+      "path": "/treatments/tui-na-hip-mobility/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 7,
+      "keywords": [
+        "tui na wrist tension",
+        "forearm massage TCM"
+      ],
+      "id": "1431",
+      "published_at": "2026-12-27T00:03:35Z"
+    },
+    {
+      "title": "Qigong for Posture Awareness: A Five-Minute Body Scan",
+      "path": "/treatments/qigong-posture-awareness/",
+      "type": "treatment",
+      "parent": "treatments",
+      "estimated_read_time": 6,
+      "keywords": [
+        "qigong posture",
+        "body awareness exercise"
+      ],
+      "id": "1432",
+      "published_at": "2026-12-27T06:12:37Z"
+    },
+    {
+      "title": "TCM Basics: What Are Jing-Well Points?",
+      "path": "/tcm-basics/jing-well-points-explained/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 6,
+      "keywords": [
+        "jing well points",
+        "acupuncture point categories"
+      ],
+      "id": "1434",
+      "published_at": "2026-12-27T12:19:51Z"
+    },
+    {
+      "title": "TCM Basics: Qi and Blood as a Delivery Network",
+      "path": "/tcm-basics/qi-blood-delivery-network/",
+      "type": "tcm-basics",
+      "parent": "tcm-basics",
+      "estimated_read_time": 6,
+      "keywords": [
+        "zong qi",
+        "chest qi TCM"
+      ],
+      "id": "1435",
+      "published_at": "2026-12-27T18:27:19Z"
+    },
+    {
+      "title": "Indoor Allergy Congestion: A TCM Environment-and-Pattern Guide",
+      "path": "/symptoms/allergies/indoor-allergy-congestion-tcm/",
+      "type": "cluster",
+      "parent": "allergies",
+      "estimated_read_time": 7,
+      "keywords": [
+        "pollen season fatigue",
+        "seasonal allergies fatigue TCM"
+      ],
+      "id": "1436",
+      "published_at": "2026-12-28T00:34:23Z"
+    },
+    {
+      "title": "Sinus Pressure After Flying: A TCM Flow Perspective",
+      "path": "/symptoms/sinus-health/sinus-pressure-flying-tcm/",
+      "type": "cluster",
+      "parent": "sinus-health",
+      "estimated_read_time": 7,
+      "keywords": [
+        "sinus pressure flying",
+        "air travel sinus pressure TCM"
+      ],
+      "id": "1437",
+      "published_at": "2026-12-28T04:55:51Z"
     }
   ]
 }
